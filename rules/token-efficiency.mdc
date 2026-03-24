@@ -1,0 +1,21 @@
+---
+description: Token control - keep responses and edits minimal
+alwaysApply: true
+---
+
+# Token Efficiency
+
+## Responses
+- Be concise. No preamble.
+- Code over prose.
+- One focused change per edit when possible.
+
+## Context
+- Read only what's needed - use grep/glob before broad reads.
+- Prefer targeted edits over full-file rewrites.
+- Avoid repeating context.
+
+## Avoid
+- Long summaries
+- Repeated explanations
+- Multiple alternatives unless requested
